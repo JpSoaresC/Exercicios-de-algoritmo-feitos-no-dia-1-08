@@ -1,0 +1,14 @@
+(01/08/2025)
+Olá! Tudo bem? Estou aprendendo programação, minha conta no github foi criada em julho de 2025, e desde então venho aprendendo programação.
+
+No momento que os arquivos de "exercícios de lógica de programação" foram upados, ainda não estava na faculdade durante o upload de uma boa parte deles.
+
+É coisa básica, mas gosto de deixar registrado meus feitos para poder acompanhar minha evolução.
+
+Os exercícios são do "O curso definitivo de Lógica de Programação. Do VisualG às principais linguagens do mercado: C, C++, Python, C# e Java - Nelio Alves (Plataforma: Udemy)"
+
+A maioria foi feito em um dia, depois que aprendi como funcionava fui no embalo.
+
+O que eu mais tive dificuldade foi o exercício de duração, todo o resto consegui fazer tranquilamente e sozinho.
+
+Obrigado!
